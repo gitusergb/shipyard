@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <main className="container">
       <section className="hero">
-        <h1>Welcome to ShipYard</h1>
+        <h1>Welcome to ShipYard pro</h1>
         <p>Discover our latest collection of products.</p>
       </section>
 
