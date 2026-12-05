@@ -9,7 +9,8 @@ export default function NotFound() {
       <p>Sorry, the product you are looking for does not exist.</p>
 
       <Link href="/" className="view-button">
-        Back to Homepage
+      <b> Back to Homepage</b>
+       
       </Link>
     </main>
   );
